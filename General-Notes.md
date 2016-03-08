@@ -1,0 +1,1 @@
++   Per another user, to get journal and book titles underlined, use the `IEEEtran` `bibliographystyle` and use the package `ulem`.
